@@ -26,10 +26,10 @@ Authorization: Bearer sk_test_51SteGOLjXEi7NQ0uWEBup5LgCjFFvLT94SZ7BkpG3Or3XeZlD
 ### Balance
 You can use the balance request to get the available or remaining amount on a credit card
 
-GET operation is only possible for this request
+`GET` operation is only possible for this request
 End-point for this operation is
 
-[/v1/balance_transactions](https://docs.stripe.com/api/balance_transactions/list)
+`[/v1/balance_transactions]`
 
   * Create events
   * Do refunds

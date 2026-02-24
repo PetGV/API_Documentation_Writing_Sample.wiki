@@ -31,6 +31,16 @@ End-point for this operation is
 
 `[/v1/balance_transactions]`
 
-  * Create events
-  * Do refunds
+Response will return standard codes:
+Response Code 200: `resource__missing`
 
+`{
+  "error": {
+    "code": "resource_missing",
+    "doc_url": "https://stripe.com/docs/error-codes/resource-missing",
+    "message": "No such balance transaction: 'txn_1MiN3gLkdIwHu7ixxapQrznl'",
+    "param": "id",
+    "request_log_url": "https://dashboard.stripe.com/acct_1SteGOLjXEi7NQ0u/test/workbench/logs?object=req_bf4f2BQ93gLqYL",
+    "type": "invalid_request_error"
+  }
+}`

@@ -32,7 +32,7 @@ End-point for this operation is
 `[/v1/balance_transactions]`
 
 Response will return standard codes:
-Response Code 200: `resource__missing`
+Response Code 400: `resource__missing`
 
 {
   "error": {

@@ -1,0 +1,28 @@
+This is my API technical writing sample
+
+# Sample Stripe API Documentation
+## Introduction
+  -> What is Stripe; What is this API all about; Use this API for financial services
+
+## How to Connect to the Stripe API
+  -> To connect to the Strip API, you need to use the https://api.stripe.com base URL. You also need to create an account on stripe.com to get full access.
+
+## How to Authenticate to the Stripe API
+  -> Go to https://api.stripe.com
+  -> Do the following:
+  -> Obtain the API key
+  -> Stripe API supports the following types of authentication
+     * Bearer token (example on how they look)
+Authorization: Bearer sk_test_51SteGOLjXEi7NQ0uWEBup5LgCjFFvLT94SZ7BkpG3Or3XeZlDu8DfytdlPJ0eVyu5BW8XwouIRVxjlOUhthWeqgg00QGSWek2o
+
+## Requests and Responses API
+  -> What requests you can make
+  -> What responses to expect
+
+## Functionality
+  -> What can you do with Stripe API
+  -> As a developer, you can
+  * Check balance on credit card
+  * Create events
+  * Do refunds
+
